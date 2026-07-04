@@ -1,10 +1,10 @@
-# 💧 Water Quality Classification Using Machine Learning
+#  Water Quality Classification Using Machine Learning
 
-## 📌 Project Overview
+##  Project Overview
 
 This project applies machine learning techniques to classify water quality using physicochemical water parameters. The objective is to develop predictive models that can accurately determine water quality categories and support environmental monitoring and decision-making.
 
-## 🎯 Objectives
+##  Objectives
 
 - Clean and preprocess the dataset.
 - Perform exploratory data analysis (EDA).
@@ -12,7 +12,7 @@ This project applies machine learning techniques to classify water quality using
 - Compare model performance.
 - Predict water quality accurately.
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - Python
 - Pandas
@@ -22,7 +22,7 @@ This project applies machine learning techniques to classify water quality using
 - Jupyter Notebook
 - Git & GitHub
 
-## 🤖 Machine Learning Models
+##  Machine Learning Models
 
 - Logistic Regression
 - Decision Tree
@@ -52,7 +52,7 @@ water-quality-classification/
 └── LICENSE
 
 
-## 👩‍💻 Author
+##  Author
 
 *Lilly Eunice Njoki Gitahi*
 
@@ -60,6 +60,6 @@ Bachelor of Science in Mathematics and Modeling Processes
 
 Interested in Machine Learning, Data Science, Artificial Intelligence, and Data Analytics.
 
-## 📫 Contact
+##  Contact
 
 - Email: lillyeunice.njoki20@students.dkut.ac.ke
